@@ -9,13 +9,13 @@ we checked it on the function `TSP` `getCenter` `shortest_path` `load_from_json`
 ## JAVA:
 
 
-![](https://github.com/GeroNir/OOP_Ex04/blob/master/data/pics/JAVA_runningtime.jpg?raw=true)
+![](https://github.com/GeroNir/OOP_Ex04/blob/master/data/pics/JAVA_runningtim.jpg?raw=true)
 
 
 ## Python:
 
 
-![](https://github.com/GeroNir/OOP_Ex04/blob/master/data/pics/Python_runningtime.jpg?raw=true)
+![](https://github.com/GeroNir/OOP_Ex04/blob/master/data/pics/Python_runningtim.jpg?raw=true)
 
 # Outputs:
 ## A0
