@@ -12,11 +12,14 @@ we checked it on the function `TSP` `getCenter` `shortest_path` `load_from_json`
 
 # Outputs:
 **A0**
- ![Alt text](A0.jpg?raw=true "A0")
+
+ ![Alt text](https://github.com/GeroNir/OOP_Ex04/blob/master/data/pics/A0.png?raw=true)
 
 **A1**
- ![Alt text](A1.jpg?raw=true "A1")
+
+ ![Alt text](https://github.com/GeroNir/OOP_Ex04/blob/master/data/pics/A1.png?raw=true)
 
 **A2**
- ![Alt text](A2.jpg?raw=true "A2")
+
+ ![Alt text](https://github.com/GeroNir/OOP_Ex04/blob/master/data/pics/A2.png?raw=true)
 
